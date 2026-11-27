@@ -1,0 +1,22 @@
+# Виртуальные окружения и локальные настройки
+.venv/
+venv/
+.env/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+.idea/
+.DS_Store
+
+# Кеши и файлы сборки Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Локальные данные каталога
+/catalog.json
